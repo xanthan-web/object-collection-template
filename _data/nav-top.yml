@@ -9,6 +9,16 @@
 - title: "About"
   url: "/about"
 - title: "Instructions"
-  url: "/instructions"
+  items:
+    - title: "Adding to the Collection"
+      url: "/instructions"
+
+    - divider: true
+
+    - heading: "For a class"
+    - title: "Add Your Work to a Class Site"
+      url: "/docs/teaching/students"
+    - title: "Run a Class Project"
+      url: "/docs/teaching/"
 - title: "Docs"
   url: "/docs"
