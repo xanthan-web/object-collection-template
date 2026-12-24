@@ -1,10 +1,10 @@
 # Object Collection Template
 
 A website template for collections built around things — artefacts, sites,
-specimens, images, places — built on the [Xanthan](https://github.com/xanthan-web/xanthan)
+specimens, images, places — built on the [Xanthan](https://github.com/xanthan-web/xanthan-web.github.io)
 framework and hosted on GitHub Pages.
 
-**[Live demo](https://xanthan-web.github.io/object-collection-template)** · **[Xanthan docs](https://xanthan-web.github.io/xanthan/docs/)**
+**[Live demo](https://xanthan-web.github.io/object-collection-template)** · **[Xanthan docs](https://xanthan-web.github.io/docs/)**
 
 ---
 
@@ -69,6 +69,11 @@ disturbing the collection underneath it.
 
 `instructions.md` covers the front matter fields in full, and ships as a page on
 the site so contributors can read it without opening the repository.
+
+If the collection is a class project, that page has a section for the class's
+own details. The steps every class shares are in the bundled docs:
+`docs/teaching/` for the instructor, and `docs/teaching/students` for students
+who have never used GitHub.
 
 ---
 

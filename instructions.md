@@ -15,6 +15,33 @@ object or an essay about several. To add either, copy one of the samples, rename
 the folder, and change what is inside. Nothing else on the site needs editing —
 the grid, the gallery, the map, and search all read from the page you just made.
 
+## If this is a class project
+
+The steps for working on a shared site are the same for every class, so they are
+written down once. [Add Your Work to a Class Site]({{ site.baseurl }}/docs/teaching/students)
+takes a student from making their own copy of the site to handing in the
+finished page. [Run a Class Project]({{ site.baseurl }}/docs/teaching/) is for
+the instructor.
+
+What differs from class to class goes here. Instructor: replace each prompt in
+*italics* with your own answer. If the collection is not a class project, delete
+this section and the two class links in `_data/nav-top.yml`.
+
+- **What to make:** *how many objects each student adds, and whether they also
+  write an essay.*
+- **The class repository:** *its address on GitHub, which is where the files are
+  kept. It is not the address of the website.*
+- **The folder to copy:** *which sample to start from, and how to name the copy.*
+- **Fields that must be typed a fixed way:** *the exact choices for `collection`,
+  `tags`, or a field of your own.*
+- **Images:** *what a caption and a credit must say, and where images may come
+  from.*
+- **Using AI:** *your policy for this assignment.*
+- **Due:** *the date, and where to hand in the address of the finished page.*
+- **Help:** *who to ask, and where.*
+
+---
+
 ## Adding an object
 
 ### The short version
