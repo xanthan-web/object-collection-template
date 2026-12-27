@@ -16,9 +16,9 @@ tags:
 
 objects:
   - slug: buddha-head
-    label: Gandhara, 4th–5th century
+    label: Gandhara, ca. 4th century
   - slug: bowl-with-dragons
-    label: Tabriz, 1210
+    label: Iran, 1210
 ---
 
 # Borrowed Forms

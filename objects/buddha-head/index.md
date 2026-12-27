@@ -1,39 +1,42 @@
 ---
-title: Head of the Buddha
-layout: base
-author: Your Name
-date: 2026-01-01
-header-image: images/buddha-head-front.jpg
-header-title: Head of the Buddha
-header-tier: banner
-header-position: center 38%
-thumbnail: images/buddha-head-front.jpg
-summary: A stucco head in which a South Asian subject is carved with Greek sculptural habits — a single object holding two traditions at once.
-geo: [33.7408, 72.7858]
-placename: Gandhara
+# From the collection sheet. Change these in the sheet: the next import rewrites them.
+title: Head of Buddha
+summary: A stucco head of the Buddha from ancient Gandhara, with traces of its paint.
+category: Head
+object-date: ca. 4th century
+year: 250
+placename: Gandhara (present-day Pakistan)
+geo: [34.0151, 71.5249]
 medium: Stucco with traces of paint
-object-date: 4th–5th century CE
+dimensions: H. 7 1/2 in. (18.4 cm); W. 4 1/4 in. (10.8 cm); D. 4 3/4 in. (12.1 cm)
 collection: The Metropolitan Museum of Art
+accession: 13.96.4
+record-url: https://www.metmuseum.org/art/collection/search/38777
 tags:
   - sculpture
   - religion
+thumbnail: images/buddha-head-front.jpg
+alt-text: Stucco head of the Buddha facing forward, the hair drawn up into a topknot
+image-credit: The Metropolitan Museum of Art, New York. Rogers Fund, 1913. Open access.
+# Yours. The import leaves everything from here down alone, and all your writing below.
+layout: record
+author: Your Name
+date: 2026-01-01
 ---
 
-# Head of the Buddha
-
-This is sample content. Replace it with your own object and keep the shape.
+This is sample content. Replace it with your own writing and keep the shape.
 
 {% include images/figure.html
-  image-path="images/buddha-head-front.jpg"
-  image-width="55%"
-  alt-text="Stucco head of the Buddha, with wavy hair and downcast eyes, on a museum mount"
-  caption="Head of the Buddha, Gandhara. [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/38777), open access."
+  image-path="images/buddha-head-back.jpg"
+  image-width="45%"
+  alt-text="The back of the stucco head on a museum mount, the surface rough and broken"
+  caption="The reverse. [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/38777), open access."
 %}
 
-Open an object page with what a reader needs before the argument starts: what
-the thing is, where it came from, what it is made of. The front matter above
-carries the catalogue facts, so they stay machine-readable and appear on the
-grid and the map without being retyped here.
+Open the writing with what a reader needs before the argument starts. The
+catalogue facts are already at the top of the page, drawn from the collection's
+spreadsheet, so there is no need to retype them here, and nothing you write
+below is changed when the sheet is imported again.
 
 ## Why this object
 

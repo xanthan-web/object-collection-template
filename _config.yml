@@ -3,3 +3,11 @@ baseurl: "/object-collection-template"   # leave empty for username.github.io re
 analytics_id:   # optional: paste your Google Analytics measurement ID (G-XXXXXXXXXX)
 search: true    # set to false to disable site search
 theme_css: canyon-wall   # see docs/reference/themes; delete this line for the default look
+
+# The collection's spreadsheet. Paste the link to a Google Sheet that anyone
+# with the link can view, then run Import Collection from the Actions tab to
+# make a page for each of its rows. Left empty, the import reads the file
+# collection.csv at the top of the site. The sheet is read only when the
+# import runs: the site builds from the pages it made, not from this link.
+# See docs/reference/collection-from-a-spreadsheet
+collection_sheet:

@@ -2,7 +2,7 @@
 title: Instructions
 layout: default
 date: 2026-01-01
-summary: How to add an object to this collection, and what each front matter field does.
+summary: How to build this collection from a spreadsheet or add to it by hand, and what each front matter field does.
 ---
 
 {% include nav/scrollspy-toc.html %}
@@ -11,9 +11,10 @@ summary: How to add an object to this collection, and what each front matter fie
 
 {: .lede}
 Everything in this collection is a folder with a page in it, whether it is an
-object or an essay about several. To add either, copy one of the samples, rename
-the folder, and change what is inside. Nothing else on the site needs editing —
-the grid, the gallery, the map, and search all read from the page you just made.
+object or an essay about several. Objects can come from a spreadsheet, one page
+for each row, or be written by hand, and a collection can mix the two. Nothing
+else on the site needs editing — the grid, the table, the gallery, the map, and
+search all read from the pages themselves.
 
 ## If this is a class project
 
@@ -42,11 +43,55 @@ this section and the two class links in `_data/nav-top.yml`.
 
 ---
 
-## Adding an object
+## Adding objects
 
-### The short version
+### From a spreadsheet
 
-1. Copy any folder under `objects/` and give the copy a new name.
+A spreadsheet is the quick way to make the pages. If your objects are rows in
+a Google Sheet, or soon will be, the import reads the sheet and writes a page
+for each row. The sample collection was made this way, from the file
+`collection.csv` at the top of the site.
+
+The sheet is only read when you run the import. What it makes is saved in your
+site as ordinary files: the pages, and a copy of every picture, recording and
+PDF the sheet links to. The site is then built from those files alone. Stop
+sharing the sheet, or delete it, and the site is exactly as it was.
+
+1. Open `collection.csv` to see the columns: a title, a date, a place, a
+   picture, and so on. Keep the ones you want, add your own, and replace the
+   sample rows with yours. Work in Google Sheets or Excel, whichever you
+   already use.
+2. Tell the site where the sheet is. For a Google Sheet, share it so that
+   anyone with the link can view it, then paste the link into `_config.yml` on
+   the `collection_sheet` line. For a file, save it as `collection.csv` in
+   place of the sample.
+3. On GitHub, open the **Actions** tab, choose **Import Collection**, and click
+   **Run workflow**. The first run changes nothing. It reports the pages it
+   would make and anything in the sheet it could not make sense of. When the
+   report looks right, run it again with **Actually change the files** ticked.
+
+Each row becomes a folder under `objects/` with a page in it. The facts at the
+top of that page come from the sheet. Everything you write underneath is
+yours, and the import never touches it.
+
+After the first import you can carry on either way. Keep using the sheet:
+correct a date there, import again, and the pages are brought up to date. Or
+leave the sheet behind and edit the pages, which are ordinary pages like any
+other. Choose one for any given fact, because an import puts back whatever
+the sheet says.
+
+For a class, the sheet divides the work cleanly: one sheet holds the facts for
+everyone's objects, and each student writes on the page for their own.
+
+[Collections from a Spreadsheet]({{ site.baseurl }}/docs/reference/collection-from-a-spreadsheet)
+lists every column the import understands, what it does with a column it does
+not, and how pictures, recordings and documents get from the sheet to the
+site.
+
+### By hand
+
+1. Copy the `cosmetic-jar` folder under `objects/` and give the copy a new name.
+   It is the sample that was written by hand.
 2. Put your images in its `images/` folder.
 3. Open `index.md` in the copy and change the front matter and the text.
 4. Commit. The object appears on the [objects page]({{ site.baseurl }}/objects)
@@ -59,26 +104,37 @@ by hyphens: `bowl-with-dragons`, not `Bowl With Dragons (final).md`.
 ### What each front matter field does
 
 The block at the top of an object page, between the `---` lines, is where the
-catalogue facts live. Write them once here and they appear everywhere.
+catalogue facts live. The import writes them from the sheet; on a page made by
+hand you type them. Either way they are written once and appear everywhere.
 
-| Field | Required | What it does |
-|-------|----------|--------------|
-| `title` | yes | The object's name, used on the page, the grid, and the map |
-| `summary` | yes | One or two sentences. Appears under the title on the grid and in the map popup |
-| `thumbnail` | yes | The image the grid tile and the gallery tile use, and the picture in the map popup. A path inside this folder, e.g. `images/bowl.jpg` |
-| `header-image` | no | The wide image across the top of the object's own page |
-| `header-title` | no | The text shown on that header. Without it the header renders empty |
-| `header-tier` | no | `hero` (full screen), `section` (~60vh), or `banner` (~22vh). The samples use `banner` |
-| `header-position` | no | Which part of the image to keep when it is cropped, e.g. `center 38%` |
-| `author` | no | Who wrote the entry. Shown on cards that display a byline |
-| `geo` | no | `[latitude, longitude]`. Add it and the object appears on the map; leave it out and it does not |
-| `placename` | no | Where the object is from, shown in the map popup |
-| `medium`, `object-date`, `collection` | no | Your own catalogue fields. These three are printed in the map popup because `map.md` asks for them by name; add whatever else your collection needs |
-| `tags` | no | A list. Objects that share a tag can be found together |
+| Field | What it does |
+|-------|--------------|
+| `title` | Required. The object's name, used on the page, the grid, the table, and the map |
+| `layout` | Required. `record`, which builds the picture and the list of facts at the top of the page |
+| `summary` | One or two sentences. Appears under the title, on the grid, and in the map popup |
+| `thumbnail` | The object's picture, on its own page and on every tile. A path inside this folder, e.g. `images/bowl.jpg` |
+| `alt-text` | What the picture shows, for readers who cannot see it |
+| `image-credit` | A line under the picture: whose image it is, and on what terms |
+| `media` | A recording, a video or a PDF to go with the object, shown under the picture: a file such as `media/interview.mp3`, or a YouTube or Vimeo link |
+| `media-caption` | A line under the player |
+| `category` | What sort of thing it is. Listed beside the picture, like the six fields below it here |
+| `object-date` | The date as you would put it on a label |
+| `maker` | Who made it |
+| `medium` | What it is made of |
+| `dimensions` | How big it is |
+| `collection` | Who holds it |
+| `accession` | Its number where it is held |
+| `year` | A plain number, such as `1210` or `-300`. The table sorts its Date column by it, so "4th century" comes before "1210 CE" |
+| `geo` | `[latitude, longitude]`. Add it and the object appears on the map; leave it out and it does not |
+| `placename` | Where the object is from, shown beside the picture and in the map popup |
+| `record-url` | The web address of the object's record at the museum or archive that holds it |
+| `facts` | Anything else, as a list of `label:` and `value:` pairs. The import makes one for every column it does not recognize |
+| `tags` | A list. Objects that share a tag can be found together |
+| `author` | Who wrote the entry |
 
-Field names you invent yourself work the same way as the ones above. If your
-collection needs `accession-number` or `excavation-season`, add it — and if you
-want it in the map popup as well, add it to the `fields` list in `map.md`.
+In the sheet, a column you invent yourself needs no setting up: head it
+*Provenance* or *Excavation season* and it appears on each object's page under
+that name.
 
 ---
 
@@ -103,7 +159,7 @@ objects:
   - slug: buddha-head
     label: Gandhara, 4th–5th century
   - slug: bowl-with-dragons
-    label: Tabriz, 1210
+    label: Iran, 1210
 ```
 
 ```liquid
@@ -144,18 +200,18 @@ write the shorter relative path, exactly as the objects do.
 ## Images
 
 Keep an object's images in its own folder, next to its page. Then a path like
-`images/bowl.jpg` works, and moving the folder moves everything with it.
+`images/bowl.jpg` works, and moving the folder moves everything with it. When
+the sheet gives a web address for a picture, the import downloads it into that
+folder for you, once. A recording, a video file or a PDF is kept the same way,
+in a `media/` folder beside the page.
 
-Two sizes are worth thinking about:
-
-- **The thumbnail** is seen small, in a grid with others. Crop it so the object
-  fills the frame. The objects page squares it; the gallery keeps whatever
-  proportions you give it, so the crop you choose is the shape it will be.
-- **The header image** runs wide and shallow across the top of the page. A tall
-  image will be cropped badly; a wide one will not.
+The object's picture is seen small in the grid and large on its own page. Crop
+it so the object fills the frame. The objects page squares it; the gallery and
+the object's page keep whatever proportions you give it.
 
 Images larger than about 2000 pixels on the long side make pages slow to load
-without looking any better. Resize before uploading.
+without looking any better. The **Optimize Images** job in the Actions tab
+resizes them for you.
 
 ---
 
@@ -178,9 +234,16 @@ the museum and link the record. Captions are the right place.
 
 ## Removing the samples
 
-The three sample objects and the two sample essays are stand-ins. When you have
-your own, delete their folders, then edit `index.md` at the top level — the hero
-text, the three featured objects, and the closing links all name them.
+The sample objects and the two sample essays are stand-ins. Most of the objects
+are rows in `collection.csv` and nothing more, so replacing the sheet replaces
+them: put your own rows in, and run **Import Collection** with **Also remove
+pages whose rows are gone** ticked. It deletes the sample pages nobody has
+written on.
+
+Three samples have writing on them, and the import never deletes writing:
+`bowl-with-dragons`, `buddha-head`, and `cosmetic-jar`. Delete those folders
+yourself, then edit `index.md` at the top level — the hero text, the three
+featured objects, and the closing links all name them.
 
 Delete the essays and nothing else breaks: the objects they cite carry on
 without them, and the essays page simply shows no cards. If your collection has
