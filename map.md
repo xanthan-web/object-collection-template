@@ -22,11 +22,13 @@ a second list to keep in step with the first.
 
 ## Putting an object on the map
 
-Add two lines to an object's front matter and it arrives:
+In the collection's spreadsheet, fill in the Latitude and Longitude columns
+for the object's row and import the sheet again. On a page written by hand, add
+two lines to its front matter:
 
 ```yaml
-geo: [38.1026, 46.3646]
-placename: Tabriz, Iran
+geo: [36.2133, 58.7958]
+placename: Nishapur, Iran
 ```
 
 Right-click a spot in [Google Maps](https://maps.google.com) and click the

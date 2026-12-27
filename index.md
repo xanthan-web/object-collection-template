@@ -9,7 +9,7 @@ hero:
   alt: Detail of a glazed bowl with coiled dragon iconography
   kicker: An object collection built with Xanthan
   title: Your Collection Name Goes Here
-  text: Everything on this page is a placeholder. Three sample objects are included so you can see the shape of a finished collection before you replace them with your own.
+  text: Everything on this page is a placeholder. A sample collection of twenty-six objects is included, most of them made from one spreadsheet, so you can see the shape of a finished collection before you replace it with your own.
   buttons:
     - label: Browse the Objects
       url: /objects
@@ -29,7 +29,7 @@ featured:
 explore:
   - label: All Objects
     url: /objects
-    text: The full grid, assembled from whatever folders exist under objects/.
+    text: The full grid, and a table that sorts and filters, assembled from whatever folders exist under objects/.
   - label: Gallery
     url: /gallery
     text: The same objects as a wall of pictures, each at its own proportions.
@@ -41,7 +41,7 @@ explore:
     text: Every object that carries geo coordinates in its front matter.
   - label: Instructions
     url: /instructions
-    text: How to add an object, and what each front matter field does.
+    text: How to build the collection from a spreadsheet, or add an object by hand.
   - label: Documentation
     url: /docs
     text: The whole Xanthan reference, including every component.
@@ -64,6 +64,13 @@ wherever they are needed: on the grid, on the map, in search.
 
 Nothing indexes objects by hand. Add a folder and it appears.
 
+You do not have to type those facts into every page. A spreadsheet with one
+row for each object is the quick way to make the pages. The import reads it
+once and saves everything in the site, pictures included, so the site never
+depends on the sheet again. What you write about each object stays on its
+page. The sample collection was made that way. The [instructions]({{ site.baseurl }}/instructions)
+have the three steps.
+
 The [essays]({{ site.baseurl }}/essays) are the other half of the arrangement.
 An object page describes one thing; an essay follows a motif, a material, or a
 gap in the record through several of them. Objects stay independent of the
@@ -76,11 +83,11 @@ disturbing the collection underneath it.
   variant="strip"
   columns=3
   kicker="Sample Objects"
-  title="Three stand-ins, here to be replaced."
+  title="Three of the stand-ins, here to be replaced."
 %}
 
 {% include layout/link-index.html
   links=page.explore
   kicker="Where to go next"
-  title="Start with the instructions, then delete these three."
+  title="Start with the instructions, then put your own sheet in."
 %}

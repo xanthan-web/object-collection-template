@@ -1,38 +1,39 @@
 ---
+# From the collection sheet. Change these in the sheet: the next import rewrites them.
 title: Bowl with Dragons
-layout: base
-author: Your Name
-date: 2026-01-01
-header-image: images/cropped-theme-essay-header.jpg
-header-title: Bowl with Dragons
-header-tier: banner
-header-position: center
-thumbnail: images/bowl-with-dragons.jpg
-summary: Coiled dragons meet at the centre of a glazed bowl, in a motif read by some scholars as a device against eclipses.
-geo: [38.1026, 46.3646]
-placename: Tabriz, Iran
-medium: Glazed ceramic
-object-date: 607 AH / 1210 CE
+summary: A luster-painted stonepaste bowl, dated by its inscription to 607 AH (1210 CE).
+category: Bowl
+object-date: dated 607 AH/1210 CE
+year: 1209
+placename: Iran
+medium: Stonepaste; glazed in opaque white, luster-painted, part of the inscription scratched in luster
+dimensions: H. 4 1/4 in. (10.8 cm) Diam. 8 7/16 in. (21.4 cm) Wt. 15.3 oz. (433.8 g)
 collection: The Metropolitan Museum of Art
+accession: '61.40'
+record-url: https://www.metmuseum.org/art/collection/search/451636
 tags:
   - ceramics
-  - iconography
+  - luster
+  - dragons
+thumbnail: images/bowl-with-dragons.jpg
+alt-text: Shallow bowl seen from slightly above, painted in brown luster with bands of decoration around a central medallion
+image-credit: The Metropolitan Museum of Art, New York. Rogers Fund, 1961. Open access.
+# Yours. The import leaves everything from here down alone, and all your writing below.
+layout: record
+author: Your Name
+date: 2026-01-01
 ---
 
-# Bowl with Dragons
+This is sample content. Replace it with your own writing and keep the shape.
 
-This is sample content. Replace it with your own object and keep the shape.
+Everything above this paragraph came from one row of the collection's
+spreadsheet: the title, the date, the medium, the picture. Everything from here
+down was written on this page, and importing the sheet again will not touch a
+word of it.
 
-{% include images/figure-wrap.html
-  image-path="images/bowl-with-dragons.jpg"
-  image-position="right"
-  image-width="42%"
-  alt-text="Glazed bowl seen from above, with coiled dragons meeting at the centre"
-  caption="[The Metropolitan Museum of Art](https://www.metmuseum.org/), open access."
-  text="This object carries `geo` coordinates in its front matter, which is all it takes to put it on the [map](../../map). Objects without coordinates simply do not appear there — nothing else needs configuring.
-
-Where an image is worth reading alongside the text rather than beneath it, `figure-wrap` sets the two side by side. Use plain `figure.html` when the image should stand on its own."
-%}
+This bowl is not on the [map](../../map), because the museum's record says only
+that it was made in Iran, and a pin needs a latitude and a longitude. Objects
+whose rows have both appear there by themselves.
 
 ## An iconography worth following
 
