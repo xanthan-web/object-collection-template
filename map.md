@@ -10,7 +10,7 @@ summary: Every object that carries coordinates, placed where it was made — the
 {: .lede}
 The same collection, arranged by place instead of by folder. An object appears
 here as soon as its front matter carries `geo:` coordinates, and its marker
-opens onto the catalogue facts already written there — nothing on this page is
+opens onto the catalog facts already written there — nothing on this page is
 a second list to keep in step with the first.
 
 {% include nav/map.html
