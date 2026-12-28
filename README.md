@@ -50,7 +50,7 @@ essays/index.md     ← the essays, assembled from essays/
 map.md              ← every object with geo coordinates
 about.md            ← what the collection is and who made it
 instructions.md     ← how to add an object
-docs/               ← full Xanthan documentation (synced from the framework)
+docs/               ← full Xanthan documentation
 ```
 
 Nothing indexes objects by hand. The grid is a Liquid query over the folder:
@@ -73,7 +73,7 @@ disturbing the collection underneath it.
 ## Getting Started
 
 1. Click **Use this template** on GitHub to make your own copy.
-2. In `_config.yml`, set `title` and `baseurl` to match your repository name.
+2. In `_config.yml`, set `title` to your collection's name.
 3. Replace the rows in `collection.csv` with your own objects, or paste the
    link to a Google Sheet into `_config.yml` on the `collection_sheet` line.
 4. In the **Actions** tab, run **Import Collection**. It previews first, and
