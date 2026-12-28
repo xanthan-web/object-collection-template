@@ -104,7 +104,7 @@ by hyphens: `bowl-with-dragons`, not `Bowl With Dragons (final).md`.
 ### What each front matter field does
 
 The block at the top of an object page, between the `---` lines, is where the
-catalogue facts live. The import writes them from the sheet; on a page made by
+catalog facts live. The import writes them from the sheet; on a page made by
 hand you type them. Either way they are written once and appear everywhere.
 
 | Field | What it does |

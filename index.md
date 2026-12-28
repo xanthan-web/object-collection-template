@@ -2,7 +2,7 @@
 title: Object Collection Template
 layout: base
 date: 2026-01-01
-summary: A starter site for collections built around things — artefacts, sites, specimens, places — where each object gets its own page and the directory assembles itself.
+summary: A starter site for collections built around things — artifacts, sites, specimens, places — where each object gets its own page and the directory assembles itself.
 
 hero:
   image: /objects/bowl-with-dragons/images/cropped-theme-essay-header.jpg
@@ -54,11 +54,11 @@ explore:
 {: .lede}
 Use this starter when the object *is* the entry and the writing supports it — a
 digital exhibit, a material-culture course, a site survey, a collection
-catalogue. Choose the Essay Collection instead when the writing leads and images
+catalog. Choose the Essay Collection instead when the writing leads and images
 illustrate it.
 
 Each object lives in its own folder under `objects/`, with its page and its
-images together. The catalogue facts — date, medium, place, coordinates, tags —
+images together. The catalog facts — date, medium, place, coordinates, tags —
 live in the front matter of that page, so they are written once and appear
 wherever they are needed: on the grid, on the map, in search.
 

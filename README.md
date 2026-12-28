@@ -1,6 +1,6 @@
 # Object Collection Template
 
-A website template for collections built around things — artefacts, sites,
+A website template for collections built around things — artifacts, sites,
 specimens, images, places — built on the [Xanthan](https://github.com/xanthan-web/xanthan-web.github.io)
 framework and hosted on GitHub Pages.
 
@@ -10,7 +10,7 @@ framework and hosted on GitHub Pages.
 
 ## What This Is
 
-Each object gets its own folder holding its page and its images. The catalogue
+Each object gets its own folder holding its page and its images. The catalog
 facts live in that page's front matter, so they are written once and read
 everywhere: an image-first grid assembles the directory, a table sorts and
 filters it, a map plots whatever carries coordinates, and search indexes the lot.
@@ -26,7 +26,7 @@ underneath is never touched.
 
 Choose this over the Essay Collection template when the object *is* the entry
 and the writing supports it — a digital exhibit, a material-culture course, a
-site survey, a collection catalogue.
+site survey, a collection catalog.
 
 A finished example: [Material Objects of the Silk Road](https://amaranth.unm.edu/silk-road/)
 
@@ -98,6 +98,6 @@ the site looks like a working collection before you add anything. Twenty-five
 of the objects are rows in `collection.csv`; one was written by hand, to show
 that the two can sit side by side. The essays deliberately
 overlap — one object is read in both — to show that an object is not used up by
-the first argument made about it. The images and the catalogue facts come from
+the first argument made about it. The images and the catalog facts come from
 [The Metropolitan Museum of Art](https://www.metmuseum.org/)'s open-access
 collection; the text is placeholder written for this template.

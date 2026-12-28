@@ -33,10 +33,10 @@ tile so the entries line up and can be read down like a list, which is what you
 want when a reader is looking for something in particular.
 
 This page is for the other kind of looking — the reader who does not yet know
-what they are after and wants to see what is here. Shape, scale, colour, and
+what they are after and wants to see what is here. Shape, scale, color, and
 condition all survive the trip to the screen when the crop does not flatten
 them, and a wall of objects at their own proportions is where a collection
-starts to look like a collection rather than a catalogue.
+starts to look like a collection rather than a catalog.
 
 Neither page is more correct. Keep both, or delete the one your collection does
 not need — deleting `gallery.md` removes this page and nothing else.
