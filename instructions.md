@@ -211,7 +211,8 @@ the object's page keep whatever proportions you give it.
 
 Images larger than about 2000 pixels on the long side make pages slow to load
 without looking any better. The **Optimize Images** job in the Actions tab
-resizes them for you.
+resizes them for you: type `objects` in its **Folder** box, since that is where
+the pictures are.
 
 ---
 
