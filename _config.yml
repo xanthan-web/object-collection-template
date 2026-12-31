@@ -10,3 +10,21 @@ theme_css: canyon-wall   # see docs/reference/themes; delete this line for the d
 # import runs: the site builds from the pages it made, not from this link.
 # See docs/reference/collection-from-a-spreadsheet
 collection_sheet:
+
+# ----------------------------------------------------------------------------
+# Files kept out of the published site. The first two are guidance for AI
+# assistants; the rest are Jekyll's own defaults, which this list replaces.
+# ----------------------------------------------------------------------------
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - .sass-cache
+  - .jekyll-cache
+  - gemfiles
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
